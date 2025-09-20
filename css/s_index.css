@@ -1,0 +1,16 @@
+#instalacion {
+    margin-top: 20px;
+    text-align: center;
+}
+#instalacion img {
+    max-width: 80%; 
+    height: 300px;         
+    border-radius: 15px;  
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4); 
+}
+#instalacion p {
+    margin-top: 15px;
+    font-style: italic;
+    font-size: 18px;
+    color: #3b2b2b;
+}

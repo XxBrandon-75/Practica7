@@ -1,0 +1,93 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    background-color: #7a7a7a;
+}
+.AreaPrincipal{
+    background-image: url("../img/fondo2.jpg");
+    background-repeat: no-repeat;
+    width: 100%;
+    height: auto;
+    opacity: 0.7;
+    -webkit-background-size:100% 100%;
+    -moz-background-size: 100% 100%;
+    -o-background-size: 100% 100%;
+    background-size:100% 100%;
+}
+#encabezado{
+    background: #daa097;
+    height: 240px;
+    text-align: center;
+    background-image: url("../img/logo.png");
+    background-repeat: no-repeat;
+    background-size: 180px 180px;
+}
+.PiePagina{
+    width: 100%;
+    height: 125px;
+    background: #15101b;
+    color: white;
+    bottom: 0;
+    position: relative;
+    left: 0;
+    text-align: center;
+    font-size: 15px;    
+}
+.PiePagina p{
+    padding: 50px;
+}
+.PiePagina a{
+    text-decoration: none;
+    color: white;
+}
+.PiePagina a:hover{
+    color:wheat;
+    text-decoration: underline;
+}
+#menu{
+    height: 40px;
+    position: relative;
+    top: 200px;
+}
+ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #7f4a4a;
+}
+li{
+    float: left;
+}
+li a{
+    display: block;
+    color: white; 
+    text-align: center;
+    padding: 10px;
+    text-decoration: none;
+}
+li a:hover{
+    background-color:#111111;
+    color: wheat;
+    border-radius: 5px;
+}
+#Datos{
+    width: 80%;
+    background-color: rgb(198, 184, 157);
+    height: 600px;
+    margin: auto;
+    opacity: 1;
+    color: #2a3e55;
+    padding: 20px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#Datos h3{
+    text-transform: uppercase;
+    color:#10151a;
+    font-size: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #7f4a4a;
+}

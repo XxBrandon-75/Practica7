@@ -1,0 +1,29 @@
+#Datos {
+    height: auto;      
+    min-height: 250px;  
+}
+#Datos h4 {
+    font-size: 15px;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    color: #5a3221;
+    font-weight: bold;
+    border-left: 5px solid #7f4a4a;
+    padding-left: 10px;
+}
+#Datos p {
+    background: #e6e2d7;
+    padding: 10px 15px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    text-align: justify;
+    font-size: 16px;
+    color: #2a2a2a;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+#Datos p:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(190, 186, 186, 0.25);
+    background:white;
+}

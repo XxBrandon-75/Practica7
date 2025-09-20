@@ -1,0 +1,38 @@
+#Datos {
+    max-width: 95%;
+    height: auto;
+    min-height: 600px;
+    margin-bottom: 90px;
+    margin: auto;
+    padding: 20px;
+}
+#Datos table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #aba28b;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    border-radius: 10px;
+    overflow: hidden;
+}
+#Datos th, #Datos td {
+    border-left: 1px solid #ddd;
+    padding: 6px;
+    text-align: center;
+    vertical-align: middle;
+}
+#Datos th {
+    background: #6e4b4b;
+    color: white;
+    font-size: 16px;
+}
+#Datos img {
+    width: 100px;     
+    height: 100px;     
+    object-fit: cover; 
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+#Datos img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
